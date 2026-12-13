@@ -1,0 +1,23 @@
+{
+  "name": "brandforge-svg-studio",
+  "version": "1.0.0",
+  "description": "BrandForge ID — AI Brand Studio Zero-Dependency (Vector SVG Logo Generator, WCAG Color Palette Auditor, Design Tokens CSS/JSON & 15-Page Printable Brand Book PDF) untuk kelas Classai.id.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "export": "node src/cli/export-brand-pack.mjs",
+    "test": "node src/cli/smoke-test.mjs"
+  },
+  "keywords": [
+    "brand-identity",
+    "svg-logo",
+    "brand-book",
+    "design-tokens",
+    "wcag",
+    "ai-design",
+    "nodejs",
+    "indonesia"
+  ],
+  "author": "Bagus Sedana (@bgsedana)",
+  "license": "MIT"
+}
